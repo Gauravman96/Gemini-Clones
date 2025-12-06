@@ -1,9 +1,37 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Gemini AI Clone (MERN + Gemini API)
 
-Currently, two official plugins are available:
+A full-stack AI chatbot application built using the MERN stack and Google’s Gemini API.  
+This project replicates the core functionality of generative AI chat systems like Gemini, providing intelligent responses, conversation context retention, and a clean chat UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+
+## 🚀 Features
+
+- 💬 Real-time AI chat using Gemini API  
+- 🧠 Context-aware conversation history  
+- ⚡ Message streaming for fast responses  
+- 🔐 JWT-based authentication  
+- 🗂️ MongoDB storage for user data & chat history  
+- 🎨 Modern UI built using React  
+- 🛡️ Input sanitization & rate limiting  
+- 🚀 Fully scalable MERN architecture  
+- 🐳 Docker-ready + easy deployment
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend:** React, Vite/CRA, Axios, TailwindCSS  
+**Backend:** Node.js, Express.js, Gemini API  
+**Database:** MongoDB (Mongoose)  
+**Security:** JWT, bcrypt, CORS, Helmet  
+**Deployment:** Docker (optional)
+
+---
+
+## 📌 Project Architecture
+
+
 # Gemini-Clone
